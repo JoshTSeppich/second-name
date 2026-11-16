@@ -1,6 +1,6 @@
 {
  "venuefold": 1,
- "exportedOn": "2026-11-09T19:31:36.006Z",
+ "exportedOn": "2026-11-16T19:18:05.934Z",
  "venues": [
   {
    "id": "vf-change",
@@ -1285,8 +1285,8 @@
    "name": "Ice Queen Magazine",
    "url": "https://www.icequeenmag.com/submissions",
    "fee": null,
-   "start": "10-01",
-   "end": "11-15",
+   "start": "07-01",
+   "end": "09-15",
    "tags": "general",
    "minPoems": 1,
    "maxPoems": 4,
@@ -1473,7 +1473,7 @@
    "minPoems": 3,
    "maxPoems": 6,
    "ai": "By submitting poetry, you certify you have not used or reproduced artificial intelligence technologies or systems in any manner",
-   "checked": "2026-10-05",
+   "checked": "2026-11-16",
    "notes": "Submit 3-6 poems in one file via Submittable. Do not resubmit until receiving a response. Previously published work not accepted. First North American Serial Rights and archival rights required upon acceptance. Response: usually within two months",
    "source": "venuefold"
   },
@@ -1558,7 +1558,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 4,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit up to 4 poems in one file. Maximum 2 submissions per calendar year; wait at least 1 year after acceptance before resubmitting. Simultaneous submissions encouraged. Requires First North American Serial Rights. No previously published work. Cap: 2 per calendar year Response: approximately 2 months Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1572,7 +1572,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit up to five poems in a single file via email. Indicate if poems are separate or a collection. 12-point font, single-spaced, numbered pages with author name and email at top; include brief bio. Response: one week to three weeks Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1586,7 +1586,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 6,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit up to six poems in a Word document. Simultaneous submissions welcome; notify if work is accepted elsewhere. Bio or work link optional. Response: within two weeks Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1600,7 +1600,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit up to 3 previously unpublished poems in email body or single .doc/.docx/.rtf/.odt file. Wait for response before submitting again; minimum 3-month wait after acceptance before resubmitting. Response: 60 days",
    "source": "venuefold"
   },
@@ -1629,7 +1629,7 @@
    "tags": "general",
    "minPoems": 3,
    "maxPoems": 5,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Rolling submissions, year-round. Submit 3-5 poems in a single document. One submission at a time; wait at least four weeks after response before submitting again. No previously published material. Response: about four weeks (often sooner)",
    "source": "venuefold"
   },
@@ -1677,7 +1677,7 @@
    "tags": "general",
    "minPoems": 3,
    "maxPoems": 5,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit 3-5 poems in a single 12pt Word (.doc) file. Include brief biography and contact information. One submission per discipline at a time. No previously published work accepted. Response: at least 90 days Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1691,7 +1691,7 @@
    "tags": "general",
    "maxPoems": 6,
    "ai": "Moon City Review does not consider, accept, or contract AI-generated work.",
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Authors are limited to six poems total per submission period, submitted in a single document. Simultaneous submissions acceptable with prompt notification of acceptance elsewhere.",
    "source": "venuefold"
   },
@@ -1705,7 +1705,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit prose poems (no line breaks) via email one piece at a time; wait for response before sending another. Up to three micros (under 200 words each) may be sent in one submission. Include short bio. Simultaneous submissions permitted; notify when piece is no longer available. 750 word maximum. Response: within 3 months",
    "source": "venuefold"
   },
@@ -1737,7 +1737,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit poems as a Word DOC to the email. Currently open for issue 10. Submissions are year-round.",
    "source": "venuefold"
   },
@@ -1751,7 +1751,7 @@
    "tags": "general",
    "minPoems": 1,
    "maxPoems": 3,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submit no more than three poems in a single document. Do not submit poems individually from the same author. Reporting time varies from one to four months. All pieces must be unpublished. Response: one to four months",
    "source": "venuefold"
   },
@@ -1793,7 +1793,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Submissions are year-round and always free. The journal publishes monthly issues primarily devoted to poetry, with space for prose and other creative pieces.",
    "source": "venuefold"
   },
@@ -1824,7 +1824,7 @@
    "minPoems": 1,
    "maxPoems": 3,
    "ai": "Please do not use AI to create your work. We do not want those pieces.",
-   "checked": "2026-10-06",
+   "checked": "2026-11-16",
    "notes": "Accepts prose poetry only (1-3 prose poems per submission); no traditional lineated forms. One submission at a time; wait one month between declined submissions. Previously published work not considered. Max 4,000 words. Cap: 300 per month across all genres Response: two months",
    "source": "venuefold"
   },
@@ -1837,7 +1837,7 @@
    "end": "06-30",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-10-19",
+   "checked": "2026-11-16",
    "notes": "Submit poetry during June or December only via Duosuma (online submissions manager). Do not submit more than once per genre per reading period. Incarcerated writers may mail submissions; all others must use online portal. Simultaneous submissions accepted. Response: 6-9 months",
    "source": "venuefold"
   },
