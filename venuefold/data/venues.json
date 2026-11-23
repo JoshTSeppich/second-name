@@ -908,7 +908,7 @@
       "guidelinesUrl": "https://www.asymptotejournal.com/submit/",
       "pageHash": "9909ea91702408bc",
       "checkedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 403",
+      "lastError": "2026-11-23: HTTP 403",
       "changedOn": "2026-10-04"
     },
     "auroras-blossoms": {
@@ -3817,7 +3817,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "The Decadent Review / Year-Round / Poetry, Nonfiction, Criticism, Theory, Reviews",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "december-magazine": {
       "name": "december magazine",
@@ -3825,7 +3825,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "december magazine / Due: Oct 1 – May 1 / Prose, Poetry, Art / Fee: $2.50",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "diacritics": {
       "name": "diaCRITICS",
@@ -3929,7 +3929,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "diode / Year-Round / Poetry (Including but Not Limited to Narrative, Experimental, Visual, Found and Erasure Poetry, Translations, and Collaborations)",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: blocked by robots.txt"
+      "lastError": "2026-11-23: blocked by robots.txt"
     },
     "dog-throat-journal": {
       "name": "Dog Throat Journal",
@@ -3963,7 +3963,7 @@
       "guidelinesUrl": "https://dogthroat.com/",
       "pageHash": "29297a98921d2d92",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79GdxgVRXWoXM6P9yoW\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXKFH8GN1rFdFGgfiMX\"}",
       "changedOn": "2026-10-05"
     },
     "doubleback-review": {
@@ -4013,7 +4013,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Dream Pop Journal / Year-Round / Poetry, Fiction, Nonfiction, Art",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 403"
+      "lastError": "2026-11-23: HTTP 403"
     },
     "dreginald": {
       "name": "DREGINALD",
@@ -4086,7 +4086,7 @@
       "guidelinesUrl": "https://www.thedriftmag.com/about/",
       "pageHash": "2828f24c3667d789",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79Gg5vP46yTUDz9iNrJ\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXKJ9ztwwB4sLWTFof6\"}",
       "changedOn": "2026-10-05"
     },
     "drift-dribble-miscellany": {
@@ -4284,7 +4284,7 @@
       "guidelinesUrl": "https://elportaljournal.com/submissions/",
       "pageHash": "b26bca17d3241dd0",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79Gi5jNshzJG9UC6sjf\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXKKzss34e2g3SGNS7W\"}",
       "changedOn": "2026-10-05"
     },
     "elsewhere": {
@@ -4427,7 +4427,7 @@
       "guidelinesUrl": "https://www.emptymirrorbooks.com/submissions",
       "pageHash": "08bfbbcbb36c39a1",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: page is mostly empty even in a browser (browser saw title \"Account Suspended\", 104 characters: \"Account Suspended This Account has been suspended. Contact your hosting provider\"); open it yourself or add a guidelinesUrl by hand",
+      "lastError": "2026-11-23: page is mostly empty even in a browser (browser saw title \"Account Suspended\", 104 characters: \"Account Suspended This Account has been suspended. Contact your hosting provider\"); open it yourself or add a guidelinesUrl by hand",
       "changedOn": "2026-10-05"
     },
     "epiphany": {
@@ -4480,7 +4480,7 @@
       "guidelinesUrl": "https://epiphanymagazine.submittable.com/submit",
       "pageHash": "deb63adc78a66264",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79H9D5GeNj4jfiqXXif\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXKpGz3PB9eKQDUZBdr\"}",
       "changedOn": "2026-10-05"
     },
     "exacting-clam": {
@@ -4589,7 +4589,7 @@
       "guidelinesUrl": "https://feedthehol.blogspot.com/2024/11/submission-guidelines-feed-holy.html",
       "pageHash": "28a4f4d10969d0e7",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: HTTP 429",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXKuo8K5Aq3QVVFzsme\"}",
       "changedOn": "2026-10-05"
     },
     "figure-1": {
@@ -4720,7 +4720,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Fowl Feathered Review / Year- Round / Poetry, Artwork / Send as Attachment to fowlpoxpress@mail2poet.com / Editor, Virgil Kay / Pays as e-Magazine Subscription",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "f-r-iction": {
       "name": "F(r)iction",
@@ -4807,7 +4807,7 @@
       "guidelinesUrl": "https://fuguejournal.com/general-submissions",
       "pageHash": "d8e38494538111f2",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HDtMj6NYNUDn6UdJF\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXKwejorNijCsZdFjWB\"}",
       "changedOn": "2026-10-05"
     },
     "garlic-press": {
@@ -4920,7 +4920,7 @@
       "guidelinesUrl": "https://thegeorgiareview.submittable.com/submit",
       "pageHash": "6511f081fe615352",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HGimdDXNyeutc7hcY\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXL2UDNVenF2ZhaqocF\"}",
       "changedOn": "2026-10-05"
     },
     "gertrude-press": {
@@ -5035,7 +5035,7 @@
       "guidelinesUrl": "https://thegoodlifereview.com/",
       "pageHash": "216d5355ec1a431b",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HVwWSnMPPUGMgszpp\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXL6tcui59rSqeHKRhJ\"}",
       "changedOn": "2026-10-05"
     },
     "good-river-review": {
@@ -5075,7 +5075,7 @@
       "guidelinesUrl": "https://www.goodriverreview.com/submissions",
       "pageHash": "0b92a088266442e1",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HXaUfnHTzt2gsmcpF\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXL8dYHJQwnBwSGWjUW\"}",
       "changedOn": "2026-10-05"
     },
     "gorko-gazette": {
@@ -5102,7 +5102,7 @@
       "guidelinesUrl": "https://thegorkogazette.com/",
       "pageHash": "11002794b7d7052b",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HYhTPXvsgEBdUuBZp\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLCvmHb2NqgexyL6SV\"}",
       "changedOn": "2026-10-05"
     },
     "graviton": {
@@ -5130,7 +5130,7 @@
       },
       "guidelinesUrl": "https://www.gravitonlit.com/submit",
       "pageHash": "1ff7d11f77f0bcb3",
-      "checkedOn": "2026-10-26",
+      "checkedOn": "2026-11-23",
       "changedOn": "2026-10-26"
     },
     "gravity-of-the-thing": {
@@ -5165,7 +5165,7 @@
       "guidelinesUrl": "https://thegravityofthething.com/",
       "pageHash": "3b897f1c17f7d741",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HozDZDJ3yEYrdGG16\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLToU7LNVpkeuQmG91\"}",
       "changedOn": "2026-10-05"
     },
     "grimoire-magazine": {
@@ -5239,7 +5239,7 @@
       "guidelinesUrl": "https://www.guernicamag.com/about/submissions/",
       "pageHash": "d6f5bc33d5aa2e85",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79HqKqELDg4d9Y1NDgi\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLVrzGPiayitSh8Bde\"}",
       "changedOn": "2026-10-05"
     },
     "half-mystic": {
@@ -5301,7 +5301,7 @@
       "guidelinesUrl": "https://www.hangingloosepress.com/submissions/",
       "pageHash": "249d23586d911994",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JBqcibvmcQkwY6GAq\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLcMRD8rajXZt8yCTZ\"}",
       "changedOn": "2026-10-05"
     },
     "harpur-palate": {
@@ -5464,7 +5464,7 @@
       "guidelinesUrl": "http://hexliterary.com/",
       "pageHash": "c5e9378a4c6699bc",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JFTeXJtAqxGiBC18A\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLgG4QMdX7Ww3De9Gx\"}",
       "changedOn": "2026-10-05"
     },
     "hinchas-de-poes-a": {
@@ -5527,7 +5527,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "HAD / Sporadically / Poetry, Flash Fiction, Flash Nonfiction",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "hoot-review": {
       "name": "HOOT Review",
@@ -5584,7 +5584,7 @@
       "guidelinesUrl": "https://www.hootreview.com/submissions/",
       "pageHash": "596d335e922aae34",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JSjo6uDJ95ByGtyHV\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLoX82osHt3BwFETP5\"}",
       "changedOn": "2026-10-05"
     },
     "hotazel-review": {
@@ -5607,7 +5607,7 @@
       "guidelinesUrl": "https://hotazelreviewlit.org/",
       "pageHash": "636e28631da5eac6",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JUichpEukQALEXHvY\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLqcPJQ36rTefXF5Yp\"}",
       "changedOn": "2026-10-05"
     },
     "ice-queen-magazine": {
@@ -5654,7 +5654,7 @@
       "guidelinesUrl": "https://www.icequeenmag.com/submissions",
       "pageHash": "7bbc10da02c77e42",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JWVGoaiRzf5mimqH5\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLsWESbxBKUpj7z4Ux\"}",
       "changedOn": "2026-10-05"
     },
     "identity-theory": {
@@ -5698,7 +5698,7 @@
       "guidelinesUrl": "https://identitytheory.submittable.com/submit",
       "pageHash": "2ea712c9dcbdd7d9",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JZ4KDnTQxNgXSjGNX\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXLwQ9K4wJ4vujBUckN\"}",
       "changedOn": "2026-10-05"
     },
     "impossible-task": {
@@ -5707,7 +5707,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Impossible Task / Year-Round / Poetry, Nonfiction, Fiction, Artwork, Music, Interviews",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "impostor": {
       "name": "Impostor",
@@ -5715,7 +5715,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Impostor / Due: October 7 – November 4 / Poetry / No Fee",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "in-conversation": {
       "name": "In Conversation",
@@ -5739,7 +5739,7 @@
       "guidelinesUrl": "https://theliteraryunderground.org/",
       "pageHash": "8dd6ec6ec92b00bc",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79Jf1z3DiAaAMZLcwkC\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXM4J84ee5dswmfaqsQ\"}",
       "changedOn": "2026-10-05"
     },
     "ink-ribbon-press-the-lemonlight-prize": {
@@ -5780,7 +5780,7 @@
       "guidelinesUrl": "https://inkandribbon.org/lemonlight-prize",
       "pageHash": "5812eb9baa742ca7",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JgqsFra6WBWakCa64\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXM6LAZxP5quDko8WDy\"}",
       "changedOn": "2026-10-05"
     },
     "indianapolis-review": {
@@ -5841,7 +5841,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "indicia / Year-Round / Poetry, Prose, Flash Prose, Art",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "ink-marrow": {
       "name": "Ink & Marrow",
@@ -5866,7 +5866,7 @@
       "guidelinesUrl": "https://inkandmarrow.com/",
       "pageHash": "8fa025432ca26acd",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79Jj25zW3kFhqwRDR2G\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXM9zRaBMJsuxAKqHUW\"}",
       "changedOn": "2026-10-05"
     },
     "interpret-magazine": {
@@ -5908,7 +5908,7 @@
       "guidelinesUrl": "https://www.interpretmagazine.com/submit",
       "pageHash": "b0507cc2c0309997",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JkY7gRr2MsCFDEKz7\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXMBu2t8wq8RtPeA3oW\"}",
       "changedOn": "2026-10-05"
     },
     "invisible-city-literary-journal": {
@@ -5979,7 +5979,7 @@
       "guidelinesUrl": "https://www.jjournal.org/submission-guidelines",
       "pageHash": "9bb03eb54adbfe56",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JnSDj6E46zMe5uimY\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXMDVX5wifbLAfVrVTn\"}",
       "changedOn": "2026-10-05"
     },
     "josephine-quarterly": {
@@ -6070,7 +6070,7 @@
       "guidelinesUrl": "http://thejournalmag.org/submit",
       "pageHash": "e2a7c2f5608cef0a",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79JrP7JR8GrTo7GiPxi\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXMHBHKipGSNuS7D5i1\"}",
       "changedOn": "2026-10-05"
     },
     "just-place": {
@@ -6098,7 +6098,7 @@
       "guidelinesUrl": "https://www.justplace.us/",
       "pageHash": "ef10860d41dcdb83",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79KEiWyZLVbdRA8VNib\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXNegcy7z2xDb3mphjb\"}",
       "changedOn": "2026-10-05"
     },
     "juxtaprose": {
@@ -6259,7 +6259,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Kithe / Year-Round / Poetry, Fiction, Flash Fiction, Nonfiction, Flash Nonfiction, Hybrid, Art / Fee: $3",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "kopi-break": {
       "name": "Kopi Break",
@@ -6375,7 +6375,7 @@
       "guidelinesUrl": "https://www.leavingslitmag.com/submit",
       "pageHash": "2af4bad267f478fe",
       "checkedOn": "2026-10-05",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79KHvFoJsRzrXpgtDTY\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXNgfRPpXdMEkVZJ6Vw\"}",
       "changedOn": "2026-10-05"
     },
     "lenticular": {
@@ -6558,7 +6558,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Long Long Journal / Year-Round / Poetry, Prose",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "los-angeles-review": {
       "name": "Los Angeles Review",
@@ -6654,7 +6654,7 @@
       "guidelinesUrl": "https://lumierereview.com/submit",
       "pageHash": "a39be02dc78fd017",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: HTTP 403",
+      "lastError": "2026-11-23: HTTP 403",
       "changedOn": "2026-10-06"
     },
     "mailbox-to-another-world": {
@@ -6769,7 +6769,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Marrow Magazine / Year-Round / Fiction, Poetry, Nonfiction, Hybrid, Artwork, Flash, Essay, Multimedia, Video, Art / No Fee / Annual Contests",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79KaXtZiavcrPbEgtT2\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXNovEbJLLfeo8jZLvj\"}",
       "guidelinesUrl": "https://marrowmagazine.com/submit/",
       "history": [],
       "record": {
@@ -6832,7 +6832,7 @@
       "guidelinesUrl": "https://mattermonthly.com/contact/",
       "pageHash": "7310957f8cb893ed",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79Kd2TnxvB6VtbWSnvM\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXNs6jLiQiSxuvYqBNu\"}",
       "changedOn": "2026-10-06"
     },
     "maudlin-house": {
@@ -6982,7 +6982,7 @@
       "guidelinesUrl": "https://midwestreview.org/submissions/",
       "pageHash": "6959defb0518fed9",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79KqbFrCGAg66yWXH6V\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXNuGTg1ojBei7CT8GJ\"}",
       "changedOn": "2026-10-06"
     },
     "missouri-review": {
@@ -7059,7 +7059,7 @@
       "guidelinesUrl": "https://modernpoetryintranslation.com/submit/",
       "pageHash": "010876c8942a5639",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: HTTP 403",
+      "lastError": "2026-11-23: HTTP 403",
       "changedOn": "2026-10-06"
     },
     "moko-caribbean-arts-and-letters": {
@@ -7183,7 +7183,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Mortar / Now / Poetry, Fiction, Flash Fiction, Nonfiction",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "nashville-review": {
       "name": "Nashville Review",
@@ -7191,7 +7191,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Nashville Review / Open: January and August / Fiction, Poetry, Nonfiction, and Translation / Paid: $25 for Poem and $100 for Prose and Art",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "nassau-review": {
       "name": "The Nassau Review",
@@ -7217,7 +7217,7 @@
       "guidelinesUrl": "https://ncc.edu/programsandcourses/academic_departments/english/nassau_review/",
       "pageHash": "f57cdd0b6cd41e4e",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79LHqpknZHjYM557dv5\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXPBS3vjNfe4Xd9Rr3z\"}",
       "changedOn": "2026-10-06"
     },
     "nelligan-review": {
@@ -7226,7 +7226,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "The Nelligan Review / Year-Round / Fiction, Poetry, Essays, Reviews, Art, Photography",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: The operation was aborted due to timeout"
+      "lastError": "2026-11-23: The operation was aborted due to timeout"
     },
     "new-delta-review": {
       "name": "New Delta Review",
@@ -7234,7 +7234,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "New Delta Review / Now / Poetry, Fiction, Nonfiction, Digital Media, Art, Reviews/Interviews",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "new-orleans-review": {
       "name": "New Orleans Review",
@@ -7273,7 +7273,7 @@
       "guidelinesUrl": "https://neworleansreview.submittable.com/Submit",
       "pageHash": "a4d709a69a8088c7",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79NcnQetaXwbvMJr5LX\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXRX3ZroGf2Y5h6vD9J\"}",
       "changedOn": "2026-10-06"
     },
     "new-poetry-in-translation": {
@@ -7282,7 +7282,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "New Poetry in Translation / Year-Round / Poetry in Translation",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "new-sinews": {
       "name": "new sinews",
@@ -7362,7 +7362,7 @@
       "guidelinesUrl": "https://oneartpoetry.com/",
       "pageHash": "eafe36eb14e730e5",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79NtoK3p46EawNVYeqk\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXRuqH6d7Kaf3SsQKpx\"}",
       "changedOn": "2026-10-06"
     },
     "other-rooms": {
@@ -7394,7 +7394,7 @@
       },
       "guidelinesUrl": "https://otherroomspress.blogspot.com/",
       "pageHash": "1fadb97ed2a13111",
-      "checkedOn": "2026-10-26",
+      "checkedOn": "2026-11-23",
       "changedOn": "2026-10-26"
     },
     "oxbow-magazine": {
@@ -7403,7 +7403,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Oxbow Magazine / Year-Round / Poetry, Fiction, Nonfiction, Hybrid, Art",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "p-queue": {
       "name": "P-QUEUE",
@@ -7411,7 +7411,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "P-QUEUE / Due: September 1 – February 1 / Online and Print / Poetry and Prose, Interdisciplinary and Cross-Genre, Essays, Articles, Criticism, Hybrid, Philosophy, Theory, Experimental and Visual Poetry / No Fee / Pays: One Contributor Copy (Print)",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "pacifica-literary-review": {
       "name": "Pacifica Literary Review",
@@ -7504,7 +7504,7 @@
       "guidelinesUrl": "https://pbq.submittable.com/submit",
       "pageHash": "b31d58b707533550",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79P1zfFnKjnUmWVEFV1\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXS2SPz4igTo36he2rh\"}",
       "changedOn": "2026-10-06"
     },
     "palette-poetry": {
@@ -7534,7 +7534,7 @@
       "guidelinesUrl": "https://www.palettepoetry.com/",
       "pageHash": "6c5f700ec3ec6693",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79P3B6X7kXPGgPdKmVS\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXS5MWU6L6jicdjLTt4\"}",
       "changedOn": "2026-10-06"
     },
     "parley-lit": {
@@ -7638,7 +7638,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Pigeon Pages / Now / Poetry, Fiction, Nonfiction / Fee: $5",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "pinch": {
       "name": "The Pinch",
@@ -7700,7 +7700,7 @@
       "guidelinesUrl": "https://pinchjournal.submittable.com/submit",
       "pageHash": "19a1dde9fa0e30ed",
       "checkedOn": "2026-10-06",
-      "lastError": "2026-11-16: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch79QCzyT13ba2tffUwC6\"}",
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSBqSn9Y1pxLxtjz6J\"}",
       "changedOn": "2026-10-06"
     },
     "pirene-s-fountain": {
@@ -7709,7 +7709,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Pirene’s Fountain / Due: May 15 – June 30 / Poetry",
       "addedOn": "2026-10-04",
-      "lastError": "2026-11-16: HTTP 404"
+      "lastError": "2026-11-23: HTTP 404"
     },
     "pithead-chapel": {
       "name": "Pithead Chapel",
@@ -7806,7 +7806,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "PlotHound Press / Year-Round / Flash, Short stories, Poetry, Nonfiction, Photography, Artwork, Fiber Arts",
       "addedOn": "2026-10-04",
-      "lastError": "2026-10-26: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "plumas-revista": {
       "name": "Plumas Revista",
@@ -7837,7 +7837,7 @@
       },
       "guidelinesUrl": "https://www.plumascolectiva.com/guidelines",
       "pageHash": "f6291e1b35b327d5",
-      "checkedOn": "2026-10-06",
+      "checkedOn": "2026-11-23",
       "lastError": null,
       "changedOn": "2026-10-06"
     },
@@ -7864,7 +7864,7 @@
       "guidelinesUrl": "https://poems4tomorrow.wixsite.com/poems-for-tomorrow",
       "pageHash": "14438d132e31b8d7",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSKgE39oSNwAfq8WoF\"}",
       "changedOn": "2026-10-06"
     },
     "poetries-in-english": {
@@ -7898,7 +7898,7 @@
       "guidelinesUrl": "https://www.poetriesinenglish.com/submissions.html",
       "pageHash": "21b6211c4b74da3b",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSNEXTJmCQs5gY1HEo\"}",
       "changedOn": "2026-10-06"
     },
     "poetry-onl": {
@@ -7941,7 +7941,7 @@
       "guidelinesUrl": "https://poetry.onl/submit",
       "pageHash": "db1add5e16311ff7",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSPUSSiNVDX9Epb8kE\"}",
       "changedOn": "2026-10-06"
     },
     "poets-reading-the-news": {
@@ -7976,7 +7976,7 @@
       },
       "guidelinesUrl": "http://www.poetsreadingthenews.com/submissions/",
       "pageHash": "5574dc83e0d93e43",
-      "checkedOn": "2026-10-06",
+      "checkedOn": "2026-11-23",
       "lastError": null,
       "changedOn": "2026-10-06"
     },
@@ -8015,7 +8015,7 @@
       "guidelinesUrl": "https://www.polluxjournal.com/submit",
       "pageHash": "c3d27a8a47b06739",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSZd8dFUyEfZngTZwo\"}",
       "changedOn": "2026-10-06"
     },
     "porcupine-literary": {
@@ -8051,7 +8051,7 @@
       "guidelinesUrl": "https://www.porcupineliterary.com/submissions",
       "pageHash": "bfe6e4fb57e7eea2",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSbsZLYBsjnA67JVNN\"}",
       "changedOn": "2026-10-06"
     },
     "portland-review": {
@@ -8097,7 +8097,7 @@
       "guidelinesUrl": "https://portlandreview.submittable.com/submit",
       "pageHash": "54560dae68f58e42",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXSfCEFsarHRz97v2QU\"}",
       "changedOn": "2026-10-06"
     },
     "posit": {
@@ -8130,7 +8130,7 @@
       },
       "guidelinesUrl": "https://positjournal.com/guidelines/",
       "pageHash": "21fa47a39d71fe28",
-      "checkedOn": "2026-10-06",
+      "checkedOn": "2026-11-23",
       "lastError": null,
       "changedOn": "2026-10-06"
     },
@@ -8156,7 +8156,7 @@
       },
       "guidelinesUrl": "https://prelude.submittable.com/submit",
       "pageHash": "0609d47a6eaffd4b",
-      "checkedOn": "2026-10-12",
+      "checkedOn": "2026-11-23",
       "changedOn": "2026-10-12"
     },
     "press-pause-press": {
@@ -8206,7 +8206,7 @@
       "guidelinesUrl": "https://presspausepress.submittable.com/submit",
       "pageHash": "054b5989873cdd6e",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXTRrLHop7Z6QsGStgC\"}",
       "changedOn": "2026-10-06"
     },
     "puerto-del-sol": {
@@ -8253,7 +8253,7 @@
       "guidelinesUrl": "https://puertodelsol.submittable.com/submit",
       "pageHash": "51c72a1c97ddf575",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXTWMwwEoVxpqXqRZBn\"}",
       "changedOn": "2026-10-06"
     },
     "puerto-del-sol-black-voices-series": {
@@ -8298,7 +8298,7 @@
       "guidelinesUrl": "https://puertodelsol.submittable.com/submit",
       "pageHash": "51c72a1c97ddf575",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXToeFs6wsr7mn6uhsv\"}",
       "changedOn": "2026-10-06"
     },
     "puerto-del-sol-voz-series": {
@@ -8345,7 +8345,7 @@
       "guidelinesUrl": "https://puertodelsol.submittable.com/submit",
       "pageHash": "51c72a1c97ddf575",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXU61ksjdzSmFSEhFm6\"}",
       "changedOn": "2026-10-06"
     },
     "punk-monk-magazine": {
@@ -8354,7 +8354,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Punk Monk Magazine / Year-Round / Fiction, Nonfiction, Poetry, Music / No Fee / LGBTQ + Femme + #OwnVoices Preferred",
       "addedOn": "2026-10-04",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXU9LggGNSvkTqfyMV7\"}",
       "history": [],
       "record": {
         "name": "Punk Monk Magazine",
@@ -8391,7 +8391,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Q/A Poetry / Year-Round / Poetry by Poets of Marginalized Genders and Sexes",
       "addedOn": "2026-10-04",
-      "lastError": "2026-10-26: fetch failed"
+      "lastError": "2026-11-23: fetch failed"
     },
     "queer-southeast-asia": {
       "name": "Queer Southeast Asia",
@@ -8399,7 +8399,7 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "Queer Southeast Asia / Year-Round / Poetry, Prose, Hybrid, Interviews, Reviews, Art",
       "addedOn": "2026-10-04",
-      "lastError": "2026-10-26: blocked by robots.txt"
+      "lastError": "2026-11-23: page is mostly empty even in a browser (browser saw title \"Contact Support\", 184 characters: \"Do Not Sell or Share My Personal Information queersoutheastasia.com Related Sear\"); open it yourself or add a guidelinesUrl by hand"
     },
     "uartet": {
       "name": "൪uartet",
@@ -8455,7 +8455,7 @@
       "guidelinesUrl": "https://www.quartetjournal.com/submissions",
       "pageHash": "43f8d89a6c214fb9",
       "checkedOn": "2026-10-06",
-      "lastError": null,
+      "lastError": "2026-11-23: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChLXV6tsfdEvo74GzhUMd\"}",
       "changedOn": "2026-10-06"
     },
     "rabid-oak": {
@@ -11349,6 +11349,13 @@
       "discoveredFrom": "https://heavyfeatherreview.org/calls/",
       "listing": "AROUND / Year-Round / Fiction (up to 3,000 Words), Poetry (up to 3 Poems), Photography, Painting, Visual Art (up to 3 Works) / Fee: €1.99 / No Contributor Payment / Worldwide",
       "addedOn": "2026-11-09"
+    },
+    "no-axis-press": {
+      "name": "No Axis Press",
+      "url": "https://noaxispress.co.uk/write",
+      "discoveredFrom": "https://heavyfeatherreview.org/calls/",
+      "listing": "No Axis Press / Year-Round / No Fee / Poetry, Prose, Hybrid",
+      "addedOn": "2026-11-23"
     }
   }
 }
