@@ -1,6 +1,6 @@
 {
  "venuefold": 1,
- "exportedOn": "2026-11-23T20:55:24.537Z",
+ "exportedOn": "2026-11-30T22:00:15.808Z",
  "venues": [
   {
    "id": "vf-change",
@@ -13,7 +13,7 @@
    "tags": "general",
    "minPoems": 3,
    "maxPoems": 8,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Open only to poets who identify as gay men. Simultaneous submissions welcome but poet must notify immediately if accepted elsewhere. Previously published work not accepted. Poems published in pairs with max 44 characters per line and ~65 lines total across both poems. Response: around April, August, and December",
    "source": "venuefold"
   },
@@ -26,7 +26,7 @@
    "end": "03-31",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Send no more than five poems per submission and no more than one active submission at a time. Do not submit translations or previously published work (in print or online). Response: Usually within three weeks Fee not stated on their page; check before paying.",
    "waiver": {
     "kind": "option",
@@ -43,7 +43,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Simultaneous submissions acceptable with immediate notification of publication. Previously published material not considered. First North American serial rights exclusive through last day of publication month. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -89,7 +89,7 @@
    "end": "09-15",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Currently closed for journal submissions; typical reading period is May 15 - Sept 15. Submissions must be sent through their submission manager, not via email or post. One submission per submission period before hearing back; simultaneous submissions encouraged with immediate notification if accepted elsewhere.",
    "source": "venuefold"
   },
@@ -118,7 +118,7 @@
    "maxPoems": 5,
    "pays": "$20 honorarium",
    "ai": "We do not accept AI-generated or AI-assisted writing or art.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Attach up to five poems in a single document with a short bio in the cover letter. Only unpublished work accepted (including work on personal blogs). Simultaneous submissions allowed but must notify immediately if accepted elsewhere. Folio proposals accepted year-round fee-free through folio@anomalouspress.org. Cap: Over 500 poetry submissions per reading period Response: about four months",
    "waiver": {
     "kind": "email",
@@ -136,7 +136,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 7,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 7 poems per submission with no length requirement. Wait to hear back before submitting again; limit submissions to twice per year maximum from your first submission date. Indicate if work is simultaneously submitted in cover letter. Include name in document or filename. Response: three months (aspirational)",
    "source": "venuefold"
   },
@@ -150,7 +150,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 3 poems per email to submissions address with $3 fee. Subject line format: first name_last name_genre. Include 75-word max bio. Simultaneous submissions allowed but disclose in cover letter. Do not send PDFs or to editor's personal email. Response: within a month",
    "source": "venuefold"
   },
@@ -180,7 +180,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 6,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit a maximum of six unpublished poems per submission. No length limits, but preference given to short (under two pages), non-rhyming poetry. One submission at a time; include \"poetry\" in subject line. Send via email to editor@leahbrowning.net with cover letter, name, mailing address, email, and short third-person bio. Response: Approximately three weeks; up to two months expected",
    "source": "venuefold"
   },
@@ -259,7 +259,7 @@
    "maxPoems": 3,
    "pays": "$20 honorarium",
    "ai": "Do not accept AI-generated or AI-assisted writing or art.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit poetry via email to beestung@sundresspublications.com with brief biographical note. Venue is for non-binary, genderqueer, and two-spirit writers. Previously-published work not accepted. Currently closed for general work until December 31st, 2026. Response: at least 3 months",
    "source": "venuefold"
   },
@@ -272,7 +272,7 @@
    "end": "09-27",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Maximum 3 poems per reading period; previously unpublished work only; submit in single document via the link provided (not email). Simultaneous submissions allowed but withdraw immediately if accepted elsewhere. Cap: 3 per reading period Response: 8 weeks Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -285,7 +285,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Simultaneous submissions welcome; notify if work is accepted elsewhere. Submit up to 3 pieces in a singular attachment via submission manager.",
    "source": "venuefold"
   },
@@ -300,7 +300,7 @@
    "tags": "general",
    "maxPoems": 4,
    "pays": "Up to 12 featured poets receive $20 honorarium; other contributors receive free PDF or eBook version of published issue",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Send up to 4 poems per email submission (6 if short forms like haiku/micro-poetry). Submit different categories in separate emails. Include third-person bio (30-40 words max). Previously published and simultaneous submissions accepted. Copy work into email body, do not attach. Include full name, return address, and pen name if desired. Response: up to 90 days",
    "source": "venuefold"
   },
@@ -327,7 +327,7 @@
    "tags": "general",
    "maxPoems": 4,
    "pays": "$20 per poem",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to four poems (or maximum ten pages) in a single document. Previously unpublished work only; First North American Serial Rights requested, all rights revert to author upon publication.",
    "source": "venuefold"
   },
@@ -342,7 +342,7 @@
    "minPoems": 3,
    "maxPoems": 5,
    "pays": "one copy of the Birmingham Poetry Review",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit three to five poems without cover letters. Must include stamped, self-addressed envelope (SASE). Does not accept electronic submissions. If work accepted elsewhere, contact immediately. Response: one to three months",
    "source": "venuefold"
   },
@@ -356,7 +356,7 @@
    "tags": "general",
    "minPoems": 3,
    "maxPoems": 6,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit 3-6 poems in one document (PDF or DOC). Maximum 10 pages. Include name and email in header of each page. Simultaneous submissions allowed but must withdraw accepted work. No previously published work accepted (including social media). Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -370,7 +370,7 @@
    "tags": "general",
    "maxPoems": 5,
    "ai": "We do not accept unsolicited book manuscripts or tolerate AI-generated work.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 5 poems (no more than 10 pages) in one .doc or .docx file. For past contributors, wait at least 2 years (online) or 2 issues (print) after work last appeared before resubmitting. Notify immediately via Submittable if work is accepted elsewhere or to withdraw part of a submission. Cap: 100 per month Response: 3–6 months Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -404,7 +404,7 @@
    "maxPoems": 5,
    "pays": "two contributor's copies",
    "ai": "Do not accept AI-generated works.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Limit to 5 poems or 10 pages maximum per submission, all in a single document. Only previously unpublished work considered. Submit one poetry submission at a time. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -418,7 +418,7 @@
    "tags": "general",
    "maxPoems": 5,
    "ai": "Not interested in publishing work assisted by or created with generative AI at any stage of the writing or editing process.</aiPolicy>\n<parameter name=\"notes\">Submit no more than 5 poems at one time. Current students and faculty of Eastern Illinois University cannot submit; former students may submit after at least five years post-matriculation. Incarcerated writers may submit via USPS.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Response: six months or more",
    "source": "venuefold"
   },
@@ -433,7 +433,7 @@
    "minPoems": 3,
    "maxPoems": 5,
    "ai": "Will not accept submissions aided by Large Language Models (LLMs) such as ChatGPT or AI-generated art tools such as Stable Diffusion, in whole or in part, unless submitter notifies editors in cover letter of specific LLM or AI-platform used; editors will include attribution upon publication.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit 3-5 poems in one document via Submittable cover letter form; no email submissions; one submission per submission period; one submission per genre. Submit during annual window only (Nov 15 - Dec 15). Response: 8-12 months",
    "source": "venuefold"
   },
@@ -477,7 +477,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Poems must be 25 lines or less (shorter preferred). Submit 3-5 poems maximum. Original, unpublished work only. Editors read submissions twice yearly (spring and fall meetings); inbox cleared twice a year.",
    "source": "venuefold"
   },
@@ -491,7 +491,7 @@
    "tags": "general",
    "maxPoems": 5,
    "pays": "No; not currently paying for submissions",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit via Duosuma only (not email without prior permission). One submission at a time; wait for response before resubmitting. Previously published work (including social media) not accepted. If published with journal in last year, wait until next year to resubmit. Poems up to 5 per submission, max 10 pages total, 12pt Times New Roman, .doc/.docx/.pdf format with author name in filename and header. Cap: 25 per reading period Response: up to 3 months, may be longer",
    "source": "venuefold"
   },
@@ -518,7 +518,7 @@
    "tags": "general",
    "minPoems": 1,
    "maxPoems": 5,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 5 poems in one file (Word DOC preferred or PDF). Simultaneous submissions allowed but notify immediately if work is accepted elsewhere. Sliding scale fee of $3–$10; editorial decisions unaffected by amount paid.",
    "source": "venuefold"
   },
@@ -552,7 +552,7 @@
    "maxPoems": 3,
    "pays": "$25 honorarium plus one copy",
    "ai": "Zero-tolerance policy for AI. Does not accept submissions generated, edited, or revised by AI.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit no more than 3 poems at a time in a single file. Poems must be typed, single- or double-spaced. Include full name, home address, and email address. File names should include title or portion thereof and author's last name. Simultaneous submissions accepted with notification if accepted elsewhere. No previously published work. Response: six to twelve months",
    "source": "venuefold"
   },
@@ -580,7 +580,7 @@
    "maxPoems": 5,
    "pays": "$20 per contributor and two contributor's copies",
    "ai": "Submissions using AI must show significant imaginative or intellectual transformation, include process description, source links, delineate human and AI contributions, and specify AI origins. Work entirely generated by AI will not be accepted.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Maximum 5 poems per submission. Current Washington College students and those who graduated in the past 4 years are ineligible. Previously published work in Cherry Tree requires 2-year wait before resubmission. Simultaneous submissions allowed but notify venue if accepted elsewhere. Response: By end of November",
    "waiver": {
     "kind": "unknown",
@@ -601,7 +601,7 @@
    "maxPoems": 6,
    "pays": "US $120 per piece, delivered on publication, via PayPal",
    "ai": "We do not accept AI-generated work. Staff prohibited from using AI to evaluate work. All paid feedback is human-written.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Unpublished work only; no previously published or online-posted work. One active submission per category at a time. Simultaneous submissions encouraged with message notification for withdrawal. No re-submissions of declined pieces. Authors must wait two years after publication before resubmitting. Minimum age 18. Poems should be single-spaced, all in one document, each on new page. Response: 30-day turn-around for magazine submissions; refund submission fee if longer",
    "source": "venuefold"
   },
@@ -631,7 +631,7 @@
    "maxPoems": 5,
    "pays": "$30/page for poetry in print journal; $25 for miCRo posts",
    "ai": "The Cincinnati Review does not consider work generated using AI at any stage of the process.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 5 poems per submission, totaling no more than 10 manuscript pages. Poet name/contact required. For miCRo: up to 3 pieces, poems 32 lines or less. One submission per calendar year per genre unless previously encouraged. Current/former UC students, faculty, staff, and families ineligible unless 2+ years removed from affiliation. One-year wait after publication before resubmitting. Cap: submissions cap per reading period (amount not specified) Response: six months typical, may take longer Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -645,7 +645,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 5 previously unpublished poems as a single Word (.doc) or .rtf file attachment. Poems should be 12-point font; indicate stanza breaks if over one page. .mp3 and compressed video files should not exceed 3 MB per email. Include brief cover letter with biographical note and full contact information (name, address, email, phone with area code). Simultaneous submissions accepted but notify immediately if accepted elsewhere. Response: varies Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -693,7 +693,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Check individual genre guidelines for specific submission requirements. Currently no open calls for submissions on this page. Response: 3-6 months Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -706,7 +706,7 @@
    "end": "09-30",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submissions open each fall (check back in September). Past chapbook contest winners available for purchase, but general submission route focuses on seasonal reading period. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -752,7 +752,7 @@
    "minPoems": 1,
    "maxPoems": 1,
    "pays": "Prize pool: $30 grand prize, $10 honorable mention. Both awarded poems featured in next issue.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "One poem per file per entry fee. Submit via contest form with file upload. Minimum 5 lines, maximum 40 lines. Previously unpublished work only. Open to writers residing in North America. Multiple entries per writer allowed. Simultaneous submissions welcome but notify immediately if accepted elsewhere. Response: Winners notified in February; public announcement March 1, 2027.",
    "source": "venuefold"
   },
@@ -766,7 +766,7 @@
    "tags": "general",
    "maxPoems": 5,
    "ai": "Absolutely NO AI GENERATED/ASSISTED MATERIAL",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Send no more than 5 poems in no more than 7 pages; exceptions for longer poems and sequences. Poems must be previously unpublished. No AI-generated or AI-assisted material. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -780,7 +780,7 @@
    "end": "11-27",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "This is a quarterly themed anthology. Current submission window closes November 27, 2026 for \"The World We Owe Tomorrow\" topic. Include brief author bio with submission.",
    "source": "venuefold"
   },
@@ -793,7 +793,7 @@
    "end": "12-31",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit up to 5 poems per submission. Simultaneous submissions accepted; notify immediately if work is placed elsewhere. All submissions must be previously unpublished. Do not use all-caps poem titles; left-justify and use 12-point font. Response: 3-4 months",
    "source": "venuefold"
   },
@@ -807,7 +807,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "This is a special series call for manifestos (six rules plus explanations). Manifestos do not count toward the one submission per month rule. Past contributors may submit regardless of the three-month wait time between acceptances. Include contributor bio in third person (less than 300 words) in email body. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -823,7 +823,7 @@
    "maxPoems": 5,
    "pays": "Free subscription of 2 different issues beginning with the issue in which work appears",
    "ai": "Cream city review does not accept any piece in which generativeAI or LLM models were used at any point in the creative process. Permanent ban if discovered.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Submit 5 poems in a single file (.doc, .docx, or PDF). No length restrictions per poem. No more than one submission per submission period. Wait at least 2 years before submitting again as a former contributor. Current UWM students and alumni who graduated in past two years are not eligible. Simultaneous submissions acceptable if CCR is notified at submission time; withdraw through Submittable if accepted elsewhere. Response: 4-7 months typically, up to 7 months",
    "source": "venuefold"
   },
@@ -837,7 +837,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Accepts poetry alongside essays, fiction, hybrid forms, interviews, and reviews focused on Vietnamese and Southeast Asian diasporic literature and culture. Submission email: submit@diacritics.org Response: within two months Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -852,7 +852,7 @@
    "maxPoems": 3,
    "pays": "No payment; contributors receive \"props,\" love, and glory",
    "ai": "Totally okay with AI-assisted work, as long as it rules. If it doesn't rule send it somewhere else.",
-   "checked": "2026-11-02",
+   "checked": "2026-11-30",
    "notes": "Do not submit work titled \"13 ways of looking at X\"; do not mention Hopwoods; students should wait until no longer a student of editors to submit; previously published work not accepted (personal websites excepted); simultaneous submissions allowed if editor is informed immediately if accepted elsewhere. Response: Typically 3 months, but can take longer; if no response after 6 months, check submissions manager",
    "source": "venuefold"
   },
@@ -1267,8 +1267,8 @@
    "name": "HOOT Review",
    "url": "https://www.hootreview.com/submissions/",
    "fee": 2,
-   "start": "10-01",
-   "end": "11-27",
+   "start": "01-01",
+   "end": "03-01",
    "tags": "general",
    "maxPoems": 2,
    "pays": "~$25 average (30% of $2 per submission when more established)",
