@@ -1,6 +1,6 @@
 {
  "venuefold": 1,
- "exportedOn": "2026-11-30T22:00:15.808Z",
+ "exportedOn": "2026-12-07T22:31:48.962Z",
  "venues": [
   {
    "id": "vf-change",
@@ -166,7 +166,7 @@
    "minPoems": 3,
    "maxPoems": 5,
    "pays": "Two contributor copies",
-   "checked": "2026-11-02",
+   "checked": "2026-12-07",
    "notes": "Send 3-5 previously unpublished poems to kurczy@gmail.com (attention Laurie D. Morrissey). If accepted elsewhere, must contact editor. Shorter poems preferred; focus on natural subjects with ecological questions.",
    "source": "venuefold"
   },
@@ -413,8 +413,8 @@
    "name": "Bluestem",
    "url": "https://bluestemmagazine.com/submit",
    "fee": 0,
-   "start": "06-01",
-   "end": "08-31",
+   "start": "12-01",
+   "end": "02-28",
    "tags": "general",
    "maxPoems": 5,
    "ai": "Not interested in publishing work assisted by or created with generative AI at any stage of the writing or editing process.</aiPolicy>\n<parameter name=\"notes\">Submit no more than 5 poems at one time. Current students and faculty of Eastern Illinois University cannot submit; former students may submit after at least five years post-matriculation. Incarcerated writers may submit via USPS.",
@@ -866,7 +866,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Poets should send up to five poems in one document (Word preferred), each piece on a separate page, with name and email at the top of each page. Cover letter must specify where each piece was previously published; pieces must no longer be available online or in active print circulation. Only submit one packet at a time and wait for a determination before submitting again. Response: Around March 15 (for submissions Aug 16-Feb 15) or September 15 (for submissions Feb 16-Aug 15)",
    "source": "venuefold"
   },
@@ -880,7 +880,7 @@
    "tags": "general",
    "minPoems": 3,
    "maxPoems": 5,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Submit 3–5 poems via Submittable in .doc/.docx with cover letter and bio. No more than 2 submissions per year; hold second submission until receiving response to first. Simultaneous submissions allowed but notify if work is accepted elsewhere. Does not accept previously published work. Response: 10 months Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -911,7 +911,7 @@
    "maxPoems": 5,
    "pays": "Contest: $300 USD (winner), $50 USD (up to 5 finalists). Full Collection: $500 USD plus 20% royalties",
    "ai": "While AI may be useful tool for research, we do not accept AI generated works",
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Poetry In-House Contest: up to 5 poems, max 60 lines each, Sept 1–Jan 15 reading period, $25 fee. Full Collection submissions: year-round, 45–100 pages, $19.99 fee, simultaneous submissions allowed but update to withdrawn if accepted elsewhere. Single Poems Premium option available with ~1-week response. Response: Full Collection: three to six months target; Premium Single Poems: roughly one week",
    "waiver": {
     "kind": "option",
@@ -929,7 +929,7 @@
    "tags": "general",
    "maxPoems": 3,
    "ai": "Work that has been created, in any part, with the assistance of AI tools is not eligible for submission or publication.",
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Poets must limit submissions to two per calendar year. Each submission may include no more than 3 poems and no more than 10 pages total. Submit poems as a single file. Previously published work is not accepted, but simultaneous submissions are allowed—notify promptly if accepted elsewhere. Response: 3 months",
    "source": "venuefold"
   },
@@ -955,7 +955,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Submit up to 3 pieces of unlineated work, less than 1,000 words each. Simultaneous submissions accepted. Venue focuses on prose poetry and genre-blurring short prose works.",
    "source": "venuefold"
   },
@@ -970,7 +970,7 @@
    "tags": "general",
    "minPoems": 3,
    "maxPoems": 5,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Submit 3-5 poems in a single document with page breaks between poems and clearly delineated titles. Simultaneous submissions allowed; notify by replying to original email if work is accepted elsewhere. Response: 6 months",
    "source": "venuefold"
   },
@@ -984,7 +984,7 @@
    "tags": "general",
    "minPoems": 1,
    "maxPoems": 3,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "One submission per author per reading period. Submit 1-3 poems in a single document. Submissions currently closed for extended hiatus; will reopen on stated reading periods. Response: three months",
    "source": "venuefold"
   },
@@ -1015,7 +1015,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Submissions handled through Ola submission manager; email submissions will be ignored. For poetry submission guidelines, refer to Ola platform. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1058,7 +1058,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Does not accept previously published material including online publication. Simultaneous submissions accepted; notify if work is accepted elsewhere. Contributors retain all rights but asked to acknowledge Figure 1 as first publisher. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1071,7 +1071,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Poets may submit up to five poems per submission. Fee applies to print edition; Aquifer (online) accepts poetry for $2.00. Simultaneous submissions allowed if withdrawn immediately upon acceptance elsewhere. Response: three months (sometimes longer)",
    "waiver": {
     "kind": "option",
@@ -1089,7 +1089,7 @@
    "tags": "general",
    "maxPoems": 5,
    "pays": "$25 per final printed page, plus two contributor copies",
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Up to five poems per submission, up to three pages per poem. Remove identifying information from manuscript and filename. Simultaneous submissions allowed; withdraw via Submittable if accepted elsewhere. Response: usually within one or two months",
    "waiver": {
     "kind": "option",
@@ -1128,7 +1128,7 @@
    "tags": "general",
    "maxPoems": 3,
    "ai": "We do not accept work generated by AI.",
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Submit via email attachment with poems anonymized. One submission per genre per reading period; wait six months between submissions if you've submitted before. Poems must be unpublished, proofread, and sent as single document (.doc/.docx or .pdf) with each poem on new page. Response: 2-4 months",
    "source": "venuefold"
   },
@@ -1199,7 +1199,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 3,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "This page lists published contributors only. No submission guidelines, fees, deadlines, or other details about how to submit are provided on this page. Fee not stated on their page; check before paying.",
    "source": "venuefold"
   },
@@ -1239,7 +1239,7 @@
    "end": "",
    "tags": "general",
    "maxPoems": 5,
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Maximum 5 poems per submission. Writers may submit no more than twice a year. Manuscripts must be paginated and clearly labeled with author name on every page. Simultaneous submissions encouraged; notify if accepted elsewhere. Response: Within 6 months, occasionally longer Fee not stated on their page; check before paying.",
    "waiver": {
     "kind": "email",
@@ -1258,7 +1258,7 @@
    "tags": "general",
    "maxPoems": 3,
    "pays": "Contributor copies for print; online contributors receive no payment",
-   "checked": "2026-11-09",
+   "checked": "2026-12-07",
    "notes": "Save poetry as one document (doc, docx, pdf). Cover letters encouraged but not required. Simultaneous submissions allowed; notify immediately if accepted elsewhere. One standalone piece per \"Side A\" feature. Original work only; HFR takes first serial rights. Response: 30 days for response; inquire after 60 days",
    "source": "venuefold"
   },
@@ -1330,8 +1330,8 @@
    "url": "https://theindianapolisreview.com/submit/",
    "submitEmail": "theindianapolisreview@gmail.com",
    "fee": 0,
-   "start": "09-01",
-   "end": "12-01",
+   "start": "04-01",
+   "end": "07-01",
    "tags": "general",
    "maxPoems": 5,
    "ai": "AI generated art or writing not accepted; work must be your own. Exceptions for collage/cento which should be noted.",
@@ -1802,8 +1802,8 @@
    "name": "The Pinch",
    "url": "https://pinchjournal.submittable.com/submit",
    "fee": 0,
-   "start": "03-01",
-   "end": "03-31",
+   "start": "12-01",
+   "end": "12-31",
    "tags": "general",
    "maxPoems": 3,
    "checked": "2026-10-06",
@@ -1833,8 +1833,8 @@
    "name": "Pleiades",
    "url": "https://pleiadesmag.com/submissions/",
    "fee": 0,
-   "start": "06-01",
-   "end": "06-30",
+   "start": "12-01",
+   "end": "12-31",
    "tags": "general",
    "maxPoems": 3,
    "checked": "2026-11-16",
@@ -2013,8 +2013,8 @@
    "name": "Radar Poetry",
    "url": "Submittable (specific URL not provided)",
    "fee": 3,
-   "start": "11-01",
-   "end": "12-01",
+   "start": "03-01",
+   "end": "04-01",
    "tags": "general",
    "minPoems": 1,
    "maxPoems": 3,
@@ -2087,8 +2087,8 @@
    "name": "Salt Hill Journal",
    "url": "https://salthilljournal.net/submit",
    "fee": 0,
-   "start": "07-01",
-   "end": "08-31",
+   "start": "12-01",
+   "end": "01-31",
    "tags": "general",
    "maxPoems": 5,
    "pays": "false",
@@ -2228,8 +2228,8 @@
    "name": "The Southeast Review",
    "url": "https://www.southeastreview.org/general-submissions",
    "fee": 3,
-   "start": "09-01",
-   "end": "11-30",
+   "start": "03-01",
+   "end": "05-31",
    "tags": "general",
    "maxPoems": 5,
    "pays": "honorarium from contributor's fund; complimentary copy for print publications",
@@ -2258,8 +2258,8 @@
    "waiver": {
     "kind": "window",
     "note": "Any writer for whom fees are a burden. Writers experiencing financial burden can reach out. Magazine states 'we can't always help out, but we like to try when we can.'",
-    "start": "11-01",
-    "end": "11-30"
+    "start": "01-01",
+    "end": "01-31"
    },
    "source": "venuefold"
   },
@@ -2443,18 +2443,16 @@
    "name": "Under a Warm Green Linden",
    "url": "https://www.greenlindenpress.com/submit",
    "fee": null,
-   "start": "08-01",
-   "end": "11-30",
+   "start": "12-01",
+   "end": "03-21",
    "tags": "general",
    "maxPoems": 3,
    "ai": "Not interested in submissions generated, full or in part, by artificial intelligence.",
    "checked": "2026-10-19",
    "notes": "Journal published annually at summer solstice. General submissions are free during reading windows (Dec 1–Mar 21). Contests have entry fees. Incarcerated poets may mail submissions with fees waived to 208 Broad Street South, Grinnell, IA 50112. AI-generated work not accepted. Fee not stated on their page; check before paying.",
    "waiver": {
-    "kind": "window",
-    "note": "Incarcerated individuals. Fees waived for mailed submissions from incarcerated individuals.",
-    "start": "12-01",
-    "end": "03-21"
+    "kind": "option",
+    "note": "Incarcerated individuals. Fees waived for mailed submissions from incarcerated individuals."
    },
    "source": "venuefold"
   },
@@ -2533,8 +2531,8 @@
    "name": "Waxwing",
    "url": "https://waxwing.submittable.com/submit",
    "fee": 0,
-   "start": "11-01",
-   "end": "11-30",
+   "start": "04-01",
+   "end": "04-30",
    "tags": "general",
    "minPoems": 1,
    "maxPoems": 5,
